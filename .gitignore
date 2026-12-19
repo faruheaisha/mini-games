@@ -1,0 +1,20 @@
+# 依赖与构建产物
+node_modules/
+dist/
+build/
+out/
+.cache/
+
+# 密钥与本地配置（绝不提交）
+.env
+.env.*
+config.local.json
+
+# 临时与杂项
+work/
+qa-captures/
+qa-out/
+.tmp_*/
+.DS_Store
+Thumbs.db
+*.log

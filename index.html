@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mini Games · 小游戏合集</title>
+<style>
+  :root { --ink: #1b1613; --paper: #f4eddc; --red: #8f1f1a; --red2: #c0392b; --gold: #d9b26a; }
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; color: #f3ead7; background:
+      radial-gradient(90% 70% at 82% 6%, #2a1f18 0%, rgba(42,31,24,0) 60%),
+      radial-gradient(80% 60% at 6% 96%, #1e1812 0%, rgba(30,24,18,0) 60%), #120f0c;
+      font-family: "Noto Serif SC", "Songti SC", "SimSun", Georgia, serif; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 78px 28px 64px; }
+  .kicker { font-family: Georgia, "Times New Roman", serif; font-size: 13px; letter-spacing: .42em; color: var(--gold); text-transform: uppercase; }
+  h1 { margin: 14px 0 6px; font-size: 62px; font-weight: 900; letter-spacing: .08em; line-height: 1.1; }
+  h1 i { font-style: normal; color: var(--red2); }
+  .lead { margin: 0; color: rgba(243,234,215,.66); font-size: 16px; letter-spacing: .12em; }
+  .rule { width: 120px; height: 4px; margin: 26px 0 40px; border-radius: 4px; background: linear-gradient(90deg, var(--red), var(--red2), rgba(192,57,43,0)); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 22px; }
+  .card { position: relative; display: block; padding: 26px 26px 24px; border-radius: 10px; text-decoration: none; color: inherit;
+      background: linear-gradient(165deg, #241d16, #16120e 72%); border: 1px solid rgba(244,236,216,.14);
+      box-shadow: 0 22px 46px rgba(0,0,0,.45); transition: transform .18s ease, border-color .18s ease; }
+  a.card:hover { transform: translateY(-4px); border-color: rgba(217,178,106,.55); }
+  .card .no { font-family: Georgia, serif; font-size: 13px; letter-spacing: .3em; color: rgba(244,236,216,.45); }
+  .card .seal { position: absolute; right: 22px; top: 22px; width: 42px; height: 42px; display: grid; place-items: center; border-radius: 8px;
+      background: var(--red); color: #fbeedd; font-size: 24px; font-weight: 900; transform: rotate(-5deg); }
+  .card h2 { margin: 14px 0 4px; font-size: 40px; letter-spacing: .08em; }
+  .card .en { font-family: Georgia, serif; font-size: 12px; letter-spacing: .34em; color: var(--gold); }
+  .card p { margin: 16px 0 0; font-size: 15px; line-height: 1.75; color: rgba(243,234,215,.68); }
+  .card .go { display: inline-block; margin-top: 20px; font-size: 14px; letter-spacing: .2em; color: #f0cd8b; }
+  .card.soon { border-style: dashed; border-color: rgba(244,236,216,.18); box-shadow: none; background: rgba(244,236,216,.03); }
+  .card.soon h2 { font-size: 28px; color: rgba(243,234,215,.4); }
+  .card.soon p { color: rgba(243,234,215,.4); }
+  footer { margin-top: 46px; font-size: 13px; letter-spacing: .08em; color: rgba(243,234,215,.42); }
+  footer a { color: rgba(240,205,139,.8); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="kicker">Mini Games · Arcade</div>
+  <h1>小游戏<i>合集</i></h1>
+  <p class="lead">一款一个文件夹，一个 index.html 即开即玩。</p>
+  <div class="rule"></div>
+
+  <div class="grid">
+    <a class="card" href="games/ink-duelists/">
+      <span class="no">01 / INK DUELISTS</span>
+      <span class="seal">墨</span>
+      <h2>墨刃对决</h2>
+      <div class="en">INK DUELISTS · 4K SUMI-E ARENA</div>
+      <p>水墨武侠竞技场：在画卷上挥毫成招，五笔相生、四境擂台、四宗师与三系笔兵，满气放出「龙云破」与「凤墨焚天」。</p>
+      <span class="go">进入游戏 →</span>
+    </a>
+
+    <div class="card soon">
+      <span class="no">02 / COMING SOON</span>
+      <h2>下一款小游戏</h2>
+      <p>这里会继续长出新的小游戏。</p>
+    </div>
+  </div>
+
+  <footer>Made by <a href="https://github.com/faruheaisha">faruheaisha</a> · 源码与说明见 <a href="https://github.com/faruheaisha/mini-games">GitHub 仓库</a></footer>
+</div>
+</body>
+</html>
